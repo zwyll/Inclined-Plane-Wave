@@ -12,19 +12,8 @@ from fun_get_response_layer_3d import fun_get_response_layer_3d
 wave_type = 'SV'
 
 # 1) Update the Disp, Velo, Acce, t and dt info
-# Read CSV and filter out empty/incomplete lines
-data_list = []
-with open("Matlab/Northridge.csv", 'r') as f:
-    for line in f:
-        line = line.strip()
-        if line and ',' in line:
-            parts = line.split(',')
-            if len(parts) == 2 and parts[0] and parts[1]:
-                try:
-                    data_list.append([float(parts[0]), float(parts[1])])
-                except ValueError:
-                    continue
-Data = np.array(data_list)
+# Read Northridge earthquake data
+Data = np.loadtxt("Northridge.csv", delimiter=',', comments=None)
 t = Data[:, 0]
 dt = t[1] - t[0]
 

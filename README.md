@@ -164,10 +164,8 @@ This tool is useful for:
 
 ## References
 
-If you use this code in your research, please cite relevant publications on:
-- Inclined plane wave theory
-- Domain Reduction Method
-- Seismic wave propagation in layered media
+If you use this code in your research, please cite our publication:
+- Wenyang Zhang, Yufeng Dong, Efficient modeling and simulation of 3D time-domain seismic plane P and SV waves in multilayered half-space with arbitrary incident angles, Soil Dynamics and Earthquake Engineering, Volume 201, 2026, 109969, ISSN 0267-7261, https://doi.org/10.1016/j.soildyn.2025.109969.
 
 
 ## Contributing
